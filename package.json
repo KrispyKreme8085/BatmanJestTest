@@ -1,0 +1,14 @@
+{
+    "scripts": {
+        "start": "node main.js",
+        "test": "jest"
+    },
+    "dependencies": {
+        "crypto": "^1.0.1",
+        "express": "^4.21.1"
+    },
+    "devDependencies": {
+        "@types/jest": "^30.0.0",
+        "jest": "^30.2.0"
+    }
+}
